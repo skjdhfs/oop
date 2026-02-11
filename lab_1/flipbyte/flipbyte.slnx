@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="flipbyte/flipbyte.vcxproj" Id="f45edfb3-249d-4eab-8ff2-cb27e6291411" />
+</Solution>
